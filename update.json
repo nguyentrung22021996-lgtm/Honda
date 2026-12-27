@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.9",
+  "versionCode": 10,
+  "versionName": "2.0",
   "apkUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk",
-  "changelog": "- Xoa han khung Z16 KEO TU DO tren ban do, tu dong bam lai GPS sau 8 giay + hien ETA quang duong/gio den\n- Them che do ban do AUTO NGAY/DEM (6h-18h sang, 18h-6h toi)\n- Them dong bo ten bai hat & dieu khien Nhac (Spotify/YouTube Music/Zing MP3) tu ESP32-S3"
+  "changelog": "- Toi uu keo ban do sieu muot khong delay: chong don hang doi TCP bang Frame-ACK (F), ha nen JPEG nhanh 38% luc dang keo va tu lam net lai khi tha tay, tang RAM cache 160 tile va bu giat tam mui ten"
 }
