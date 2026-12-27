@@ -3,7 +3,7 @@
 Hệ thống đồng hồ phụ thông minh **ESP32-S3 (2.8" ST7789)** + ứng dụng Android **VarioMap** cho xe máy **Honda Vario 2017**.
 
 ## Tải trực tiếp bản mới nhất
-- **App Android VarioMap (`v2.2`, build 12):** [VarioMap.apk](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk) | [update.json](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/update.json)
+- **App Android VarioMap (`v2.3`, build 13):** [VarioMap.apk](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk) | [update.json](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/update.json)
 - **Firmware ESP32-S3 OTA (`v2.3`, build 5):** [firmware.bin](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/firmware.bin) | [fw_update.json](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/fw_update.json)
 
 ## Tính năng nổi bật
