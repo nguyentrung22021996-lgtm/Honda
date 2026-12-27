@@ -1,16 +1,13 @@
-# Honda Vario 2017 — VarioMap Companion App
+# Honda Vario 2017 — VarioMap & ESP32-S3 Smart Dashboard
 
-Ứng dụng Android đi kèm đồng hồ phụ **ESP32-S3 (2.8" ST7789)** cho xe máy **Honda Vario 2017**.
+Hệ thống đồng hồ phụ thông minh **ESP32-S3 (2.8" ST7789)** + ứng dụng Android **VarioMap** cho xe máy **Honda Vario 2017**.
 
-## Tải trực tiếp bản APK mới nhất
-- **Phiên bản:** `v1.8` (`versionCode: 8`)
-- **Tải file cài đặt:** [VarioMap.apk](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk)
-- **File kiểm tra cập nhật tự động (OTA):** [update.json](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/update.json)
+## Tải trực tiếp bản mới nhất
+- **App Android VarioMap (`v1.9`, build 9):** [VarioMap.apk](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk) | [update.json](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/update.json)
+- **Firmware ESP32-S3 OTA (`v2.0`, build 2):** [firmware.bin](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/firmware.bin) | [fw_update.json](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/fw_update.json)
 
-## Tính năng chính
-- Bản đồ chạy ngầm (Google Maps VN + giao thông, Chế độ tối, Vệ tinh, OSM) — tắt màn hình điện thoại vẫn chạy mượt lên ESP32-S3.
-- Nhận chia sẻ địa điểm từ Google Maps & dẫn đường A → B, kéo trượt / phóng to thu nhỏ trực tiếp trên màn hình 2.8".
-- Cảnh báo biển báo tốc độ & camera phạt nguội / Waze / Gofa / Vietmap.
-- Hiện cuộc gọi đến (**SIM, Zalo, Messenger, Telegram, WhatsApp, Viber...**) và bấm **Nghe / Từ chối / Tắt máy** trực tiếp trên màn ESP32.
-- Hiện tin nhắn nổi + Hộp thư lưu 8 tin gần nhất.
-- **Tự động cập nhật online (OTA)** ngay trong app từ kho GitHub này.
+## Tính năng nổi bật
+- **Bản đồ chạy ngầm (Google Maps + kẹt xe / Tự động Ngày-Đêm / Vệ tinh / OSM):** tắt màn hình điện thoại bỏ túi vẫn chạy mượt, tự bám lại GPS sau 8 giây không kéo tay, hiện ETA quãng đường & thời gian đến.
+- **Nhắc bảo dưỡng Vario 2017:** tự cộng ODO/Trip bền vững vào Flash, nhắc thay **Nhớt máy / Nước mát / Nhớt láp**.
+- **Cuộc gọi, Tin nhắn & Điều khiển Nhạc:** 4 tab chính (`DASH | BAN DO | GOI/TIN | CAI DAT`), nghe/từ chối/tắt cuộc gọi SIM & Zalo/Mess/Tele, đọc 8 tin nhắn gần nhất, điều khiển Spotify / YouTube Music / Zing MP3.
+- **Tự động cập nhật không dây (OTA) từ GitHub:** cả App Android lẫn Firmware ESP32-S3 đều tự tải và cập nhật trực tiếp qua Wi-Fi không cần cắm cáp.

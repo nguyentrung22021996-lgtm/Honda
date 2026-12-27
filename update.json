@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.8",
+  "versionCode": 9,
+  "versionName": "1.9",
   "apkUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk",
-  "changelog": "- Sua dut diem 100% loi ESP32 tu nhay man hinh CALL | Cuoc goi den tren vivo OriginOS 5 (bo han kich hoat gia tu AudioManager.MODE_RINGTONE bi ket tren MediaTek Dimensity)\n- Sua watchdog tu dong dong CALL:END khi tat may tren DT khong bi kẹt boi MODE_RINGTONE\n- Loc bo spam Bong bong chat Messenger khoi Log thong bao + xoa man goi khi mat TCP ESP32"
+  "changelog": "- Xoa han khung Z16 KEO TU DO tren ban do, tu dong bam lai GPS sau 8 giay + hien ETA quang duong/gio den\n- Them che do ban do AUTO NGAY/DEM (6h-18h sang, 18h-6h toi)\n- Them dong bo ten bai hat & dieu khien Nhac (Spotify/YouTube Music/Zing MP3) tu ESP32-S3"
 }
