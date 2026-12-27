@@ -3,7 +3,7 @@
 Ứng dụng Android đi kèm đồng hồ phụ **ESP32-S3 (2.8" ST7789)** cho xe máy **Honda Vario 2017**.
 
 ## Tải trực tiếp bản APK mới nhất
-- **Phiên bản:** `v1.4` (`versionCode: 4`)
+- **Phiên bản:** `v1.5` (`versionCode: 5`)
 - **Tải file cài đặt:** [VarioMap.apk](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk)
 - **File kiểm tra cập nhật tự động (OTA):** [update.json](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/update.json)
 

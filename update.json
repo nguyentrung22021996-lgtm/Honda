@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.4",
+  "versionCode": 5,
+  "versionName": "1.5",
   "apkUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk",
-  "changelog": "- Sua loi tu tat Quyen 1 Cam ung nguoc tren vivo OriginOS 5 / Android 15 (tra ve cau hinh nhe)\n- Sua xung dot kenh gui lenh TCP giua 2 che do ban do + hien xac nhan ESP32 DA NHAN\n- Ho tro tin nhan Zalo gop nhom (InboxStyle) va them nut XEM LOG THONG BAO THUC TE"
+  "changelog": "- Them CallMonitor bat cuoc goi SIM truc tiep qua TelephonyCallback + tra ten danh ba (khong phu thuoc Notification)\n- Bat cuoc goi Zalo / Messenger / Telegram qua trang thai nhac chuong he thong AudioManager.MODE_RINGTONE + quet activeNotifications + goi y app dang mo"
 }
