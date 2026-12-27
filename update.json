@@ -1,0 +1,6 @@
+{
+  "versionCode": 2,
+  "versionName": "1.2",
+  "apkUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk",
+  "changelog": "- Them tu dong cap nhat online truc tiep tu GitHub\n- Ho tro cuoc goi (SIM, Zalo, Messenger, Telegram, WhatsApp, Viber...) + nut Nghe / Tu choi / Tat may tren ESP32-S3\n- Ho tro tin nhan noi va Hop thu 8 tin gan nhat"
+}
