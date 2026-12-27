@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "v2.1",
+  "versionCode": 4,
+  "versionName": "v2.2",
   "binUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/firmware.bin",
-  "notes": "Toi uu keo ban do sieu muot 0ms cuc bo bang PSRAM mapSprite + Frame-ACK chong delay TCP"
+  "notes": "Tiếng Việt có dấu UTF-8 toàn giao diện, đổi BINH thành Acquy, đổi tên xe từ điện thoại, nhắc bảo dưỡng Bão Dưỡng Ní Ơi!"
 }

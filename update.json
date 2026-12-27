@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "2.0",
+  "versionCode": 11,
+  "versionName": "2.1",
   "apkUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk",
-  "changelog": "- Toi uu keo ban do sieu muot khong delay: chong don hang doi TCP bang Frame-ACK (F), ha nen JPEG nhanh 38% luc dang keo va tu lam net lai khi tha tay, tang RAM cache 160 tile va bu giat tam mui ten"
+  "changelog": "- Ho tro day du Tieng Viet co dau (UTF-8) cho cuoc goi, tin nhan Zalo/Mess/Tele, ten bai nhac va ten duong dan duong\n- Them tinh nang Doi ten xe hien thi tren dong ho ESP32-S3 (VD: VARIO 17) truc tiep tu dien thoai"
 }
