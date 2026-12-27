@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.5",
+  "versionCode": 6,
+  "versionName": "1.6",
   "apkUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk",
-  "changelog": "- Them CallMonitor bat cuoc goi SIM truc tiep qua TelephonyCallback + tra ten danh ba (khong phu thuoc Notification)\n- Bat cuoc goi Zalo / Messenger / Telegram qua trang thai nhac chuong he thong AudioManager.MODE_RINGTONE + quet activeNotifications + goi y app dang mo"
+  "changelog": "- Sua dut diem loi nhan tin nhan bi hien nham man hinh cuoc goi va khong tat duoc (bo USAGE_NOTIFICATION_RINGTONE + loai tru nut Tra loi nhanh cua tin nhan)\n- Sua loi treo giao dien DANG NGHE tren ESP32 khi tat may tren dien thoai (tu dong gui CALL:END ngay khi SIM/Audio/Notif ket thuc)"
 }
