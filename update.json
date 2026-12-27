@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.6",
+  "versionCode": 7,
+  "versionName": "1.7",
   "apkUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk",
-  "changelog": "- Sua dut diem loi nhan tin nhan bi hien nham man hinh cuoc goi va khong tat duoc (bo USAGE_NOTIFICATION_RINGTONE + loai tru nut Tra loi nhanh cua tin nhan)\n- Sua loi treo giao dien DANG NGHE tren ESP32 khi tat may tren dien thoai (tu dong gui CALL:END ngay khi SIM/Audio/Notif ket thuc)"
+  "changelog": "- Sua dut diem loi nhay man hinh cuoc goi den lien tuc (bo loc channelId bi dinh missed_call / dich vu nen, loc trung CALL moi giay khi dang nghe, chan goi nho & nut Goi lai)\n- Dong bo khoa dismissedCallKeys giua Notification & CallMonitor"
 }
