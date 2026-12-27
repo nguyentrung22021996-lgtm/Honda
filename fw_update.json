@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "v2.2",
+  "versionCode": 5,
+  "versionName": "v2.3",
   "binUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/firmware.bin",
-  "notes": "Tiếng Việt có dấu UTF-8 toàn giao diện, đổi BINH thành Acquy, đổi tên xe từ điện thoại, nhắc bảo dưỡng Bão Dưỡng Ní Ơi!"
+  "notes": "Nâng cấp biển chỉ dẫn rẽ đồ họa 2 dòng (mũi tên rẽ trái/phải/quay đầu/thẳng/đích nét dày + khoảng cách + tên đường tiếng Việt có dấu) trên cả Bản đồ và Dashboard"
 }

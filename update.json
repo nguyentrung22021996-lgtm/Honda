@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.1",
+  "versionCode": 12,
+  "versionName": "2.2",
   "apkUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk",
-  "changelog": "- Ho tro day du Tieng Viet co dau (UTF-8) cho cuoc goi, tin nhan Zalo/Mess/Tele, ten bai nhac va ten duong dan duong\n- Them tinh nang Doi ten xe hien thi tren dong ho ESP32-S3 (VD: VARIO 17) truc tiep tu dien thoai"
+  "changelog": "- Sua triet de loi Share link Google Maps bao khong tim thay dia diem (bat chuan staticmap/pin HTML 200KB + tra cuu 3 tang Google GMS Geocoder -> Photon -> OSM)\n- Them dinh tuyen Xe may (Valhalla motor_scooter biet di hem, tranh cao toc, OSRM du phong) + tinh khoang cach doc duong cong & tu ve lai duong nhanh 6s\n- Nang cap doc chi dan re truc tiep tu Google Maps chay ngam (tat man hinh bo tui van nhan mui ten trai/phai/quay dau + ten duong tieng Viet co dau)"
 }
