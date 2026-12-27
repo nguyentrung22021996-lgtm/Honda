@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.2",
+  "versionCode": 3,
+  "versionName": "1.3",
   "apkUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk",
-  "changelog": "- Them tu dong cap nhat online truc tiep tu GitHub\n- Ho tro cuoc goi (SIM, Zalo, Messenger, Telegram, WhatsApp, Viber...) + nut Nghe / Tu choi / Tat may tren ESP32-S3\n- Ho tro tin nhan noi va Hop thu 8 tin gan nhat"
+  "changelog": "- Sua loi bat cuoc goi Zalo/Messenger/Telegram tren Android 12-15 (ho tro CallStyle + fullScreenIntent + Accessibility tu doc man hinh goi va bam nut Nghe/Tat)\n- Tu dong ket noi lai Notification Listener sau khi cap nhat APK va bao trang thai DANG CHAY OK / CAN BAT LAI"
 }
