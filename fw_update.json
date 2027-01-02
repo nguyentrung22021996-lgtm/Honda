@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "v2.4",
+  "versionCode": 7,
+  "versionName": "v2.5",
   "binUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/firmware.bin",
-  "notes": "Đổi chân K-Line sang GPIO 4 (RX) và GPIO 7 (TX) cách nhau 2 chân cho thoáng dễ hàn với IC L9637D; dời phao xăng PA2 sang GPIO 5"
+  "notes": "Nâng cấp giao thức K-Line Vario 2017 (xoay vòng 3 kiểu Init FE 04 FF FF / FE 04 72 8C / trực tiếp, chống nhiễu echo đầu khung) + thêm màn hình soi lỗi IC L9637D/Echo/Hex trực tiếp trong ECU Pro -> Soi Byte"
 }
