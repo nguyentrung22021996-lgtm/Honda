@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "v2.3",
+  "versionCode": 6,
+  "versionName": "v2.4",
   "binUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/firmware.bin",
-  "notes": "Nâng cấp biển chỉ dẫn rẽ đồ họa 2 dòng (mũi tên rẽ trái/phải/quay đầu/thẳng/đích nét dày + khoảng cách + tên đường tiếng Việt có dấu) trên cả Bản đồ và Dashboard"
+  "notes": "Đổi chân K-Line sang GPIO 4 (RX) và GPIO 7 (TX) cách nhau 2 chân cho thoáng dễ hàn với IC L9637D; dời phao xăng PA2 sang GPIO 5"
 }
