@@ -4,7 +4,7 @@ Hệ thống đồng hồ phụ thông minh **ESP32-S3 (2.8" ST7789)** + ứng d
 
 ## Tải trực tiếp bản mới nhất
 - **App Android VarioMap (`v2.3`, build 13):** [VarioMap.apk](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk) | [update.json](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/update.json)
-- **Firmware ESP32-S3 OTA (`v2.5`, build 7):** [firmware.bin](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/firmware.bin) | [fw_update.json](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/fw_update.json)
+- **Firmware ESP32-S3 OTA (`v2.6`, build 8):** [firmware.bin](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/firmware.bin) | [fw_update.json](https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/fw_update.json)
 
 ## Tính năng nổi bật
 - **Dẫn đường Xe máy tắt màn hình (Valhalla Scooter + Google Maps ngầm):** Share link Google Maps bắt chuẩn tọa độ 99%, dẫn đường Xe máy biết đi hẻm / tránh cao tốc (tự vẽ lại đường sau 6 giây nếu rẽ nhầm), HOẶC chạy song song Google Maps thật tắt màn hình để hiện biển rẽ đồ họa 2 dòng (`Rẽ trái / Rẽ phải / Quay đầu / Đích` + số mét + tên đường tiếng Việt có dấu) ngay trên nền Google Maps + kẹt xe!
