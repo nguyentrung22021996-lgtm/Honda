@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "v2.6",
+  "versionCode": 9,
+  "versionName": "v2.7",
   "binUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/firmware.bin",
-  "notes": "Chuẩn hóa 100% sơ đồ giải mã Bảng 0x17 thực tế xe Honda Vario 2017: RPM, TPS, Nước ECT (byte 09), Acquy (byte 10), Phun xăng INJ (byte 11-12), Góc đánh lửa (byte 13), Van IACV (byte 14) và Tốc độ km/h (byte 15)"
+  "notes": "Sửa lỗi lệch 1 byte khi đọc mã lỗi FI Honda (tránh đọc nhầm mã phụ -1 thành lỗi 01 MAP), phân biệt rõ lỗi Hiện hành vs Lịch sử cũ (kèm mã phụ và Raw Hex đối chiếu)"
 }
