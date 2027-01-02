@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "v2.7",
+  "versionCode": 10,
+  "versionName": "v2.8",
   "binUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/firmware.bin",
-  "notes": "Sửa lỗi lệch 1 byte khi đọc mã lỗi FI Honda (tránh đọc nhầm mã phụ -1 thành lỗi 01 MAP), phân biệt rõ lỗi Hiện hành vs Lịch sử cũ (kèm mã phụ và Raw Hex đối chiếu)"
+  "notes": "Hỗ trợ đồng bộ số km tổng (ODO) trực tiếp từ app điện thoại VarioMap (lệnh ODO:xxxxx.x, lưu bền vững vào Flash và tự cộng tiếp từ tốc độ K-Line) + gửi ODO thực về hiển thị trên điện thoại"
 }

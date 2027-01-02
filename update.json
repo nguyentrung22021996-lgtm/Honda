@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.3",
+  "versionCode": 14,
+  "versionName": "2.4",
   "apkUrl": "https://raw.githubusercontent.com/nguyentrung22021996-lgtm/Honda/main/VarioMap.apk",
-  "changelog": "- Sua loi hien 'Da an noi dung thong bao' tu Google Maps tren Android 15 / vivo OriginOS 5: loc bo chu an & doc truc tiep chi dan re tu RemoteViews cua Google Maps\n- Sua loi keo ban do bi giat nguoc/khong xem duoc khi Share dia chi: tach luong tinh tuyen rieng, chi auto-reroute khi xe dang chay (>=5 km/h), giu camera 45s luc dung yen & cho thu nho toi muc Zoom 11 de xem tron lo trinh"
+  "changelog": "- Thêm ô Đồng bộ số km tổng (ODO) sang đồng hồ ESP32-S3 (nhập VD 72468.8 bấm ĐỒNG BỘ ODO là lưu ngay, hỗ trợ gửi thẳng không cần bật bản đồ!)\n- Hiển thị luôn số ODO thực tế của ESP32 ngay trên thanh thông số ECU của điện thoại"
 }
